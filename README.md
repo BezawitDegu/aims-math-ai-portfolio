@@ -13,7 +13,8 @@ Hands-on mathematical and algorithmic projects in Python for the AIMS AI for Sci
 ### Calculus
 - **Gradient Descent from Scratch** (`calculus/gradient_descent.ipynb`)  
   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BezawitDegu/aims-math-ai-portfolio/blob/main/calculus/gradient_descent.ipynb)
-- **SIR Epidemic Model** *(coming soon)*
+- **SIR Epidemic Model** (`calculus/sir_epidemic_model.ipynb`)  
+  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BezawitDegu/aims-math-ai-portfolio/blob/main/calculus/sir_epidemic_model.ipynb)
 
 ### Probability & Statistics
 - **Naive Bayes Spam Classifier** *(coming soon)*
