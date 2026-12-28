@@ -11,7 +11,8 @@ Hands-on mathematical and algorithmic projects in Python for the AIMS AI for Sci
   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BezawitDegu/aims-math-ai-portfolio/blob/main/linear_algebra/recommendation_system.ipynb)
 
 ### Calculus
-- **Gradient Descent from Scratch** *(coming soon)*
+- **Gradient Descent from Scratch** (`calculus/gradient_descent.ipynb`)  
+  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BezawitDegu/aims-math-ai-portfolio/blob/main/calculus/gradient_descent.ipynb)
 - **SIR Epidemic Model** *(coming soon)*
 
 ### Probability & Statistics
